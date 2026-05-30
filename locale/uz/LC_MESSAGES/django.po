@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 12-normativ\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: accounts/views.py:24
+msgid "Invalid username or password"
+msgstr "Login yoki parol noto'g'ri"
+
+#: templates/home.html:4 templates/posts/list.html:9
+msgid "Home"
+msgstr "Bosh sahifa"
+
+#: templates/home.html:7
+msgid "Welcome"
+msgstr "Xush kelibsiz"
+
+#: templates/home.html:8 templates/posts/list.html:4
+#: templates/posts/list.html:7
+msgid "Post List"
+msgstr "Postlar ro'yxati"
+
+#: templates/home.html:9 templates/posts/create.html:4
+#: templates/posts/create.html:7
+msgid "Create Post"
+msgstr "Post yaratish"
+
+#: templates/home.html:10
+msgid "Logout"
+msgstr "Chiqish"
+
+#: templates/login.html:5 templates/login.html:8 templates/login.html:14
+msgid "Login"
+msgstr "Kirish"
+
+#: templates/login.html:12
+msgid "Username"
+msgstr "Foydalanuvchi nomi"
+
+#: templates/login.html:13
+msgid "Password"
+msgstr "Parol"
+
+#: templates/login.html:17
+msgid "Login with Google"
+msgstr "Google orqali kirish"
+
+#: templates/posts/create.html:8
+msgid "Back"
+msgstr "Orqaga"
+
+#: templates/posts/list.html:8
+msgid "New Post"
+msgstr "Yangi post"
